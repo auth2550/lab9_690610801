@@ -5,6 +5,25 @@ using namespace std;
 
 //[Missing Code 1] Write definition of the function findGrade() here.
 
+char findGrade(float score){
+	char x;
+	if(score > 90){
+		return x = 'A';
+	}
+	else if(score > 75){
+		return x = 'B';
+	}
+	else if(score > 60){
+		return x = 'C';
+	}
+	else if(score > 45){
+		return x = 'D';
+	}
+	else{
+		return x = 'F';
+	}
+}
+
 int main(){
 	//Input the number of students
 	int N,i = 0;
@@ -18,8 +37,10 @@ int main(){
 		cout << "Name of student " << i+1 << ": ";
 		cin.ignore();
 		//[Missing Code 2] Get name of the i-th students that may include whitespace.
+		getline(cin,name[i]);
 		cout << "Score of student " << i+1 << ": ";
 		//[Missing Code 3] Get score of the i-th students.
+		cin >> score[i];
 		i++;
 	}
 	
